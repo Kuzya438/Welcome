@@ -8,14 +8,14 @@ int main() {
 	SetConsoleOutputCP(1251);
 
 	std::string name{};
-	std::cout << "Ââåäèòå èìÿ: ";
+	std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð¸Ð¼Ñ: ";
 	std::getline(std::cin >> std::ws, name);
 
 	std::string family{};
-	std::cout << "Ââåäèòå ôàìèëèþ: ";
+	std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ„Ð°Ð¼Ð¸Ð»Ð¸ÑŽ: ";
 	std::getline(std::cin >> std::ws, family);
 
-	std::cout << "Çäðàâñòâóéòå, " + name + ' ' + family + '!' << std::endl;
+	std::cout << "Ð—Ð´Ñ€Ð°Ð²ÑÑ‚Ð²ÑƒÐ¹Ñ‚Ðµ, " + name + ' ' + family + '!' << std::endl;
 
 	return EXIT_SUCCESS;
 }
